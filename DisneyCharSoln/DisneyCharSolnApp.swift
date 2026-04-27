@@ -11,7 +11,7 @@ import SwiftUI
 struct DisneyCharSolnApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CharacterListView()
         }
     }
 }
