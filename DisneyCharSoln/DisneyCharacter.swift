@@ -10,7 +10,7 @@ import Foundation
 struct DisneyCharacter: Codable, Identifiable {
     let id = UUID().uuidString
     var name: String
-    var imageURL: String?
+    var imageUrl: String?
     var films: [String]
     var tvShows: [String]
     var videoGames: [String]
@@ -20,7 +20,7 @@ struct DisneyCharacter: Codable, Identifiable {
     
     enum CodingKeys: CodingKey {
         case name
-        case imageURL
+        case imageUrl
         case films
         case tvShows
         case videoGames

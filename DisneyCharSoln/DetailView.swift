@@ -16,7 +16,7 @@ struct DetailView: View {
                     .font(.largeTitle)
                     .bold()
                 
-                AsyncImage(url: URL(string: character.imageURL ?? "questionmark.square.dashed")) { phase in
+                AsyncImage(url: URL(string: character.imageUrl ?? "questionmark.square.dashed")) { phase in
                     if let image = phase.image { // we have a valid image
                         image
                             .resizable()
@@ -111,7 +111,7 @@ struct DetailView: View {
 #Preview {
     DetailView(character: DisneyCharacter(
         name: "Swifty",
-        imageURL: "https://developer.apple.com/assets/elements/icons/swift/swift-128x128_2x.png",
+        imageUrl: "https://developer.apple.com/assets/elements/icons/swift/swift-128x128_2x.png",
         films: ["Swifty Musical"],
         tvShows: ["A Swifty Cartoon", "A Very Swifty Christmas"],
         videoGames: ["Swift Cart"],
